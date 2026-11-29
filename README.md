@@ -6,9 +6,6 @@
   <p><strong>Course Instructor:</strong> Dr. Khasteh &nbsp;&nbsp; | &nbsp;&nbsp; <strong>Head TA:</strong> Engineer Ghorbani</p>
   <br>
   <p>
-    <a href="README_FA.md">فارسی</a> | <strong>English</strong>
-  </p>
-  <p>
     <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python 3.10+">
     <img src="https://img.shields.io/badge/Course-Discrete_Mathematics-0F766E?style=for-the-badge" alt="Discrete Mathematics">
     <img src="https://img.shields.io/badge/Topic-Classical_Cryptography-D97706?style=for-the-badge" alt="Classical Cryptography">
